@@ -1,9 +1,9 @@
 ## API定義
 
-| パス | 処理 |
-| ----- | ---- |
-| GET /task/${id} | タスクの取得 |
-| POST /task | タスクの作成 |
-| PUT /task/${id} | タスクの更新 |
-| DELETE /task/${id} | タスクの削除 |
-| GET /tasks | タスク一覧の取得 |
+| パス | HTTP Method | 処理 |
+| ----- | --------- | --- |
+| /task/${id} | GET | タスクの取得 |
+| /task | POST | タスクの作成 |
+| /task/${id} | PUT | タスクの更新 |
+| /task/${id} | DELETE | タスクの削除 |
+| /tasks | GET | タスク一覧の取得 |
